@@ -1,6 +1,8 @@
 # SSH into a Steam Frame
 
-Log into your Steam Frame from your PC. The Frame and PC must be on the same Wi-Fi.
+Log into your Steam Frame from your PC. Mainly useful for developing: copy builds over, run them and read their logs without taking the headset off.
+
+The Frame and PC must be on the same Wi-Fi.
 
 ## 1. On the Frame (once)
 
